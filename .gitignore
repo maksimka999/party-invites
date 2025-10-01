@@ -1,0 +1,10 @@
+# Compiled Go binaries
+*.exe
+partyinvites
+
+# IDE and editor configuration
+.vscode/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
